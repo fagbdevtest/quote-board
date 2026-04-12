@@ -416,3 +416,15 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+
+# Credenciales locales
+**/appsettings.Development.json
+
+# Variables de entorno
+.env
+.env.local
+
+# Carpetas de compilación
+**/bin/
+**/obj/
